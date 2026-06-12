@@ -1,0 +1,58 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: Fileref LOGINSREQ assigned to ./logins-request.xml.
+NOTE: Fileref PERSONSREQ assigned to ./persons-request.xml.
+NOTE: DATA _null_
+
+NOTE: Writing to fileref loginsreq (/tmp/work/logins-request.xml)
+NOTE: DATA _null_ completed. Output written to fileref loginsreq (/tmp/work/logins-request.xml)
+NOTE: DATA _null_
+
+NOTE: Writing to fileref personsreq (/tmp/work/persons-request.xml)
+NOTE: DATA _null_ completed. Output written to fileref personsreq (/tmp/work/persons-request.xml)
+NOTE: DATA _null_
+
+NOTE: Reading from fileref loginsreq (logins-request.xml)
+LOGINS XML: <GetMetadataObjects>
+LOGINS XML: <Reposid>$METAREPOSITORY</Reposid>
+LOGINS XML: <Type>Login</Type>
+LOGINS XML: <Objects/>
+LOGINS XML: <NS>SAS</NS>
+LOGINS XML: <Flags>67109124</Flags>
+LOGINS XML: <Options>
+LOGINS XML: <Templates>
+LOGINS XML: <Login Id="" Name="" />
+LOGINS XML: </Templates>
+LOGINS XML: </Options>
+LOGINS XML: </GetMetadataObjects>
+
+NOTE: Read 12 rows from loginsreq.
+NOTE: Wrote _null_ (12 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA _null_
+
+NOTE: Reading from fileref personsreq (persons-request.xml)
+PERSONS XML: <GetMetadataObjects>
+PERSONS XML: <Reposid>$METAREPOSITORY</Reposid>
+PERSONS XML: <Type>Person</Type>
+PERSONS XML: <Objects/>
+PERSONS XML: <NS>SAS</NS>
+PERSONS XML: <Flags>67109124</Flags>
+PERSONS XML: <Options>
+PERSONS XML: <Templates>
+PERSONS XML: <Person Id="" Name="" />
+PERSONS XML: </Templates>
+PERSONS XML: </Options>
+PERSONS XML: </GetMetadataObjects>
+
+NOTE: Read 12 rows from personsreq.
+NOTE: Wrote _null_ (12 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Fileref LOGINSREQ cleared.
+NOTE: Fileref PERSONSREQ cleared.

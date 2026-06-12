@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_xml_query_templates",
+  "source_file": "logins.sas + persons.sas",
+  "source_blob_sha": "47c10288f94ab780d73d9ea6c78284501be65141",
+  "source_commit": "a80cbb698b549459d6ead0b583e72e0aff3ded4e",
+  "tier": "real_data",
+  "notes": "Extracted DATA step XML-building logic from logins.sas and persons.sas. PROC METADATA requires a live SAS Metadata Server (not testable via API); the DATA step portion that constructs GetMetadataObjects XML request templates runs standalone. Adapted to use relative paths instead of named XML files. Both templates (Login and Person) write correctly and are read back to verify."
+}
